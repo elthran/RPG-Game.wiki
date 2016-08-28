@@ -1,1 +1,1 @@
-Welcome to the flask-game wiki! The game is created by elthran and jimmy-gnahz. Jimmy-gnahz is responsible for 10% of creating the game :D (20% of coding and 0% of writing thousands of exciting lore pages). Elthran is responsible for everything else :'(
+Welcome to the flask-game wiki! The game is created by elthran and jimmy-gnahz. Jimmy-gnahz is responsible for creating 10% of the game :D (20% of coding and 0% of writing thousands of exciting lore pages). Elthran is responsible for everything else :'(
