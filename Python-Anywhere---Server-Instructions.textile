@@ -3,5 +3,6 @@ To update the game on our server you need to follow a few steps:
 - CD to the game folder (should show which branch of GitHub it's connected to)
 - Git Pull to the current commit that you want to be on
 - Go into the files stored on Pythonanywhere and delete the database.db from the /static/ folder
+- Edit app.py and delete the entire "if __name__ == '__main__':" function
 - Run app.py from either the Bash console or from the file itself
-- ??? Have pythonanywhere refresh our game ???
+- ??? Have pythonanywhere reload our game ???
