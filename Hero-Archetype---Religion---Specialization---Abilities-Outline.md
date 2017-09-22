@@ -7,6 +7,7 @@ The beginning of the game will have the character choose tasks and options which
 * Opportunist/Orator (Bard/Merchant) - A character who solves problems using speech and dialogue.
 
 In the middle of the game the character will discover multiple religions and will need to choose one to advance. Gods are:
+
 _Wisdom / Shadows / Sun / Death / Forests / Air / Moon+Ice / Metal / Water / Corruption_
 
 Based upon the character's archetype and religion, multiple specializations (classes) will become available. Examples (God + Archetype):
