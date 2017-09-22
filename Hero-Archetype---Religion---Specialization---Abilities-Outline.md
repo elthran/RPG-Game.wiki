@@ -17,3 +17,4 @@ Based upon the character's archetype and religion, multiple specializations (cla
 * Pirate = Water + Scoundrel
 * Thief = Shadow + Scoundrel
 * Windrider = Brute + Air... rides a horse or other beast + light weapon specialitiy ... spears?
+* Mechanist = Metal + Philosopher - builds exo-skelletons to improve himself and his abilities
