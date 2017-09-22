@@ -12,6 +12,7 @@ _Wisdom / Shadows / Sun / Death / Forests / Air / Moon+Ice / Metal / Water / Cor
 
 Based upon the character's archetype and religion, multiple specializations (classes) will become available. Examples (God + Archetype):
 * Forests + Ascetic/Philosopher = Druid
-* Shadow + Scoundrel = Assassin
+* Death + Scoundrel = Assassin
 * Death + Philosopher = Necromancer
 * Water + Scoundrel = Pirate
+* Shadow + Scoundrel = Thief
