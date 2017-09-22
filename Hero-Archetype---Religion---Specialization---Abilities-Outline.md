@@ -16,3 +16,4 @@ Based upon the character's archetype and religion, multiple specializations (cla
 * Necromancer = Death + Philosopher
 * Pirate = Water + Scoundrel
 * Thief = Shadow + Scoundrel
+* Windrider = Brute + Air... rides a horse or other beast + light weapon specialitiy ... spears?
