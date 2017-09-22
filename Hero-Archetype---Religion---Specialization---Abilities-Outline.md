@@ -11,8 +11,8 @@ In the middle of the game the character will discover multiple religions and wil
 _Wisdom / Shadows / Sun / Death / Forests / Air / Moon+Ice / Metal / Water / Corruption_
 
 Based upon the character's archetype and religion, multiple specializations (classes) will become available. Examples (God + Archetype):
-* Forests + Ascetic/Philosopher = Druid
-* Death + Scoundrel = Assassin
-* Death + Philosopher = Necromancer
-* Water + Scoundrel = Pirate
-* Shadow + Scoundrel = Thief
+* Druid = Forests + Ascetic/Philosopher
+* Assassin = Death + Scoundrel
+* Necromancer = Death + Philosopher
+* Pirate = Water + Scoundrel
+* Thief = Shadow + Scoundrel
