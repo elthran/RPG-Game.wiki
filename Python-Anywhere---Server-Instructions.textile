@@ -1,6 +1,6 @@
 To update the game on our server you need to follow a few steps:
 - Open a Bash Console on pythonanywhere.com
-     email: users_needing_to_be_removed    password: marlen
+     email: jacobbrunner@gmail.com        password: marlen
 - CD to the game folder (should show which branch of GitHub it's connected to)
 - Git Pull to the current commit that you want to be on
 - Go into the files stored on Pythonanywhere and delete the database.db from the /static/ folder
