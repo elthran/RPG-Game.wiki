@@ -40,12 +40,12 @@ Abilities:
 
    Basic (available to every player in the game):
        _The basic set of 5. You must master one set to advance. They cost 1/2/2/2/3 (10 total points)_
-      Alchemy (Required to become Philosopher) +1%/3%/5%/7%/10% effectiveness of all potions
-      Bargain (Required to become Opportunist) -1%/3%/5%/7%/10% cost of all goods
-      Packmule (Required to become Brute) +1/3/5/7/10 carrying capacity
-      Concealment (Required to become Scoundrel) +1%/3%/5%/7%/10% better chance of not being detected
-      Discipline (Required to become Ascetic) 
-      Foraging (Required to become Survivalist) +1%/3%/5%/7%/10% better chance of discovering items
+* Alchemy (Required to become Philosopher) +1%/3%/5%/7%/10% effectiveness of all potions
+* Bargain (Required to become Opportunist) -1%/3%/5%/7%/10% cost of all goods
+* Packmule (Required to become Brute) +1/3/5/7/10 carrying capacity
+* Concealment (Required to become Scoundrel) +1%/3%/5%/7%/10% better chance of not being detected
+* Discipline (Required to become Ascetic) 
+* Foraging (Required to become Survivalist) +1%/3%/5%/7%/10% better chance of discovering items
 ________________________________________________________________________________________________________________________
 
    Archetype - Survivalist:
