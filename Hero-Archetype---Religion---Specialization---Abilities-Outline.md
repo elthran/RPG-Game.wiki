@@ -18,3 +18,28 @@ Based upon the character's archetype and religion, multiple specializations (cla
 * Thief = Shadow + Scoundrel
 * Windrider = Brute + Air... rides a horse or other beast + light weapon specialitiy ... spears?
 * Mechanist = Metal + Philosopher - builds exo-skelletons to improve himself and his abilities
+________________________________________________________________________________________________________________________
+
+At start of the testing I want to incorporate 2 archetypes and 2 religions: (survivalist / philosopher) and (forest / death)
+
+Abilities:
+
+   Basic (available to every player in the game):
+
+   Archetype - Survivalist:
+
+   Archetype - Philosopher:
+
+   Pantheon - Forest:
+
+   Pantheon - Death:
+
+   Spec - Druid (Philosopher + Forest):
+
+   Spec - Necromancer (Philosopher + Death):
+
+   Spec - Hunter (Survivalist + Forest):
+
+   Spec - Vampire (Survivalist + Death):
+
+   
