@@ -4,7 +4,7 @@ To migrate the database (if you have old content/new user accounts on the server
 2. Open a [Bash Console](https://www.pythonanywhere.com/user/elthran/consoles/bash/new). Preferable at the top level directory.
 3. In shell run `mysqldump -h elthran.mysql.pythonanywhere-services.com -u elthran -p7ArQMuTUSoxXqEfzYfUR 'elthran$rpg_database' -t > mydb_data.sql`
 4. Go to the [list of files](https://www.pythonanywhere.com/user/elthran/files/home/elthran) and download the new **mydb_data.sql** file and save it in your local _RPG-game/static_ directory.
-....... This didn't work. Trying new way using alembic and reverting to an older commit.
+>....... This didn't work. Trying new way using alembic and reverting to an older commit.
 
 5. Open a bash console in your local _RPG-game/static_ directory.
 6. In shell run `mysql -u elthran -h localhost -p7ArQMuTUSoxXqEfzYfUR 'rpg_database' -f < mydb_data.sql`
