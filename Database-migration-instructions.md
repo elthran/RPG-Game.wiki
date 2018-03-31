@@ -9,8 +9,20 @@ To migrate the database (if you have old content/new user accounts on the server
 > Considering using 2 new databases for migrations. old_database (database with old style schema), new_database (database with new style schema), rpg_database (regular-ignored for now)
 8. Run `python3 clean_start.py -m` -> This should create a database called _old_rpg_database_ that is blank and has the current schema to import the MySQL dump into.
 9. In shell run `mysql -u elthran -h localhost -p7ArQMuTUSoxXqEfzYfUR 'old_rpg_database' < static/mydb_data.sql` -> this should import the data from the Server database into your local database for migration through Alembic.
-12. Merge the latest code into this branch `git merge origin/master`
-13. Fix any merge conflicts and push the code.
+10. Merge the latest code into this branch `git merge origin/master`
+11. Fix any merge conflicts and push the code.
+12. Run `python3 clean_start -f` and quit when the database is fully loaded (ctrl+c). This will create a new database _rpg_database_ with the current schema.
+13. Write a data migration script in migrations/ folder called data_migration_v1 (or whatever migration version you are on). There should be some helper functions in the folder and other examples of migration scripts as well.
+13. Run `python3 migrations/data_migration_v1.py` (or whatever migration version we are on).
+14. Dump the data back out. Run `-u elthran -h localhost -p7ArQMuTUSoxXqEfzYfUR 'rpg_database' -t > mydb_new_data.sql`.
+15. Upload this file to the server.
+16. Migrate the code on the server to the latest version and run the clean_start -f script.
+17. Import the migrated data into the migrated database via `mysql -h elthran.mysql.pythonanywhere-services.com -u elthran -p7ArQMuTUSoxXqEfzYfUR 'elthran$rpg_database' < mydb_new_data.sql`
+> Take a long break.
+
+
+
+>More failed options ...
 14. Run `alembic revision --autogenerate -m "Latest Schema"` - **!important! do NOT run `alembic upgrade head`.**
 15. Modify the newly created "7acbd0f9b122_latest_schema.py" file (RPG-game/alembic/versions/7acbd0f9b122_latest_schema.py) and do the migration of the data manually! NOTE: the number will be random.
 
