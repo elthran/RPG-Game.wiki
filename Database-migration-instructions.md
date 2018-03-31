@@ -9,7 +9,7 @@ To migrate the database (if you have old content/new user accounts on the server
 > Considering using 2 new databases for migrations. old_database (database with old style schema), new_database (database with new style schema), rpg_database (regular-ignored for now)
 8. Run `python3 clean_start.py -m` -> This should create a database called _old_rpg_database_ that is blank and has the current schema to import the MySQL dump into.
 9. In shell run `mysql -u elthran -h localhost -p7ArQMuTUSoxXqEfzYfUR 'old_rpg_database' < static/mydb_data.sql` -> this should import the data from the Server database into your local database for migration through Alembic.
-12. Merge the latest code into this branch `git merge origin/master` or origin/distribution or whatever ...
+12. Merge the latest code into this branch `git merge origin/master`
 13. Fix any merge conflicts and push the code.
 14. Run `alembic revision --autogenerate -m "Latest Schema"` - **!important! do NOT run `alembic upgrade head`.**
 15. Modify the newly created "7acbd0f9b122_latest_schema.py" file (RPG-game/alembic/versions/7acbd0f9b122_latest_schema.py) and do the migration of the data manually! NOTE: the number will be random.
