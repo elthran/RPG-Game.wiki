@@ -15,7 +15,7 @@ To migrate the database (if you have old content/new user accounts on the server
 12. 1. **Optional** Modify the alembic.ini file. Set `sqlalchemy.url = mysql+mysqldb://elthran:7ArQMuTUSoxXqEfzYfUR@localhost/old_rpg_database`
     1. **Optional** Run `alembic revision --autogenerate -m "Latest Schema"` ... and use the newly created file in RPG-Game/alembic/versions file to help you create the data_migration file ...
 13. Write a data migration script in migrations/ folder called data_migration_v1 (or whatever migration version you are on). There should be some helper functions in the folder and other examples of migration scripts as well.
-14. Run `python3 migrations/data_migration_v1.py` (or whatever migration version we are on). NOTE: you can use `python3 clean_start.py -f` while debugging your migration script as it will only reset the new style database while leaving the old one unchanged.
+14. Run `python3 migrations/data_migration_v1.py` (or whatever migration version we are on). **NOTE**: you can use `python3 clean_start.py -f` while debugging your migration script as it will only reset the new style database while leaving the old one unchanged.
 
 > Considering dumping full database schema as well as data .. this might prevent conflicts with prebuilt_objects.py
 15. Dump the data back out. Run `-u elthran -h localhost -p7ArQMuTUSoxXqEfzYfUR 'rpg_database' -t > mydb_new_data.sql`.
