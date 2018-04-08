@@ -6,6 +6,7 @@ To migrate the database (if you have old content/new user accounts on the server
 4. Go to the [list of files](https://www.pythonanywhere.com/user/elthran/files/home/elthran) and download the new **mydb_data.sql** file and save it in your local _RPG-game/static_ directory.
 5. Open a bash console in your local _RPG-Game_ directory.
 6. Run `git checkout -b database_migration origin/distribution` -> where distribution branch is running on the same commit as the server (commit _5913cbb4bdccb9ea36c71cadc61a18e60e5b4f07_). This should mean that your database structure is compatible.
+7. Then run `git push --set-upstream origin database_migration`. Or database_migration will _be_ distribution.
 > Using 2 databases during migrations. **old_rpg_database** (database with old style schema), **rpg_database** (database with new style schema, created via `python3 clean_start.py -f`)
 7. Run `python3 clean_start.py -m` -> This should create a database called _old_rpg_database_ that is blank and has the current (old style) schema to import the MySQL dump into.
 8. In shell run `mysql -u elthran -h localhost -p7ArQMuTUSoxXqEfzYfUR 'old_rpg_database' < static/mydb_data.sql` -> this should import the data from the Server database into your local database for migration.
