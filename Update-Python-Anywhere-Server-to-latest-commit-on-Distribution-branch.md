@@ -10,3 +10,6 @@ To update the game on our server you need to follow a few steps:
 9. Go to [PythonAnyWhere -> Web tab](https://www.pythonanywhere.com/user/elthran/webapps/#tab_id_elthran_pythonanywhere_com) and click on the **Reload elthran.pythonanywhere.com** button.
 10. Inevitably ... debug the errors found in https://www.pythonanywhere.com/user/elthran/files/var/log/elthran.pythonanywhere.com.error.log and https://www.pythonanywhere.com/user/elthran/files/var/log/elthran.pythonanywhere.com.access.log and https://www.pythonanywhere.com/user/elthran/files/var/log/elthran.pythonanywhere.com.server.log. I can't remember which is the important one. I'll try and remember to update this when I do.
 11. Commit and push your fixes back to the distribution branch for reintegration into the master branch.
+
+Helpful tips:
+Upgrade a package using: `pip3.5 install --user -U jinja2` - the --user installs for the pythonanwhere user (me), -U or --upgrade upgrades the package.
