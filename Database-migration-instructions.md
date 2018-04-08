@@ -18,7 +18,7 @@ To migrate the database (if you have old content/new user accounts on the server
 14. Run `python3 migrations/data_migration_v1.py` (or whatever migration version we are on). **NOTE**: you can use `python3 clean_start.py -f` while debugging your migration script as it will only reset the new style database while leaving the old one unchanged.
 
 > Considering dumping full database schema as well as data .. this might prevent conflicts with prebuilt_objects.py
-15. Dump the data back out. Run `mysqldump -u elthran -h localhost -p7ArQMuTUSoxXqEfzYfUR 'rpg_database' -t > mydb_new_data.sql`.
+15. Dump the data back out. Run `mysqldump -u elthran -h localhost -p7ArQMuTUSoxXqEfzYfUR 'rpg_database' > mydb_new_data.sql`. (dumps data and schema)
 16. Upload this file to the [server](https://www.pythonanywhere.com/user/elthran/files/home/elthran).
 17. [Migrate the code on the server to the latest version](https://github.com/elthran/RPG-Game/wiki/Update-Python-Anywhere-Server-to-latest-commit-on-Distribution-branch)
 18. Run the clean_start -f script. (from the terminal on the server). This will reset the server database schema to the current version.
