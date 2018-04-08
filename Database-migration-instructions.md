@@ -27,7 +27,7 @@ To migrate the database (if you have old content/new user accounts on the server
 
 
 
->More failed options ...
+### More failed options ...
 14. Run `alembic revision --autogenerate -m "Latest Schema"` - **!important! do NOT run `alembic upgrade head`.**
 15. Modify the newly created "7acbd0f9b122_latest_schema.py" file (RPG-game/alembic/versions/7acbd0f9b122_latest_schema.py) and do the migration of the data manually! NOTE: the number will be random.
 
