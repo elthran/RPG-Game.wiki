@@ -15,4 +15,4 @@ They look like:
 
 All other Proficiency implementation are (I believe) the same or similar to the Item style of proficiency. Though the custom Base value might not exist in other implementations?
 
-For an additional testable set of examples check out specifications/proficiencies_specification.ipynb
+For an additional testable set of examples check out [specifications/proficiencies_specification.ipynb](https://github.com/elthran/RPG-Game/blob/master/specifications/proficiencies_specification.ipynb) 
