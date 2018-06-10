@@ -3,13 +3,13 @@ To migrate the database (if you have old content/new user accounts on the server
 1. Log in to [PythonAnywhere](https://www.pythonanywhere.com/login/).
 2. Open a [Bash Console](https://www.pythonanywhere.com/user/elthran/consoles/bash/new). Preferable at the top level directory.
 3. In shell run `mysqldump -h elthran.mysql.pythonanywhere-services.com -u elthran -p7ArQMuTUSoxXqEfzYfUR 'elthran$rpg_database' -t > mydb_data.sql`
-4. Go to the [list of files](https://www.pythonanywhere.com/user/elthran/files/home/elthran) and download the new **mydb_data.sql** file and save it in your local _RPG-game/static_ directory.
+4. Go to the [list of files](https://www.pythonanywhere.com/user/elthran/files/home/elthran) and download the new **mydb_data.sql** file and save it in your local _RPG-game_ directory.
 5. Open a bash console in your local _RPG-Game_ directory.
 6. Run `git checkout -b database_migration origin/distribution` -> where distribution branch is running on the same commit as the server (commit _5913cbb4bdccb9ea36c71cadc61a18e60e5b4f07_). This should mean that your database structure is compatible.
 7. Then run `git push --set-upstream origin database_migration`. Or database_migration will _be_ distribution.
 > Using 2 databases during migrations. **old_rpg_database** (database with old style schema), **rpg_database** (database with new style schema, created via `python3 clean_start.py -f`)
 8. Run `python3 clean_start.py -m` -> This should create a database called _old_rpg_database_ that is blank and has the current (old style) schema to import the MySQL dump into.
-9. In shell run `mysql -u elthran -h localhost -p7ArQMuTUSoxXqEfzYfUR 'old_rpg_database' < static/mydb_data.sql` -> this should import the data from the Server database into your local database for migration.
+9. In shell run `mysql -u elthran -h localhost -p7ArQMuTUSoxXqEfzYfUR 'old_rpg_database' < mydb_data.sql` -> this should import the data from the Server database into your local database for migration.
 10. Merge the latest code into this branch `git merge origin/master`
 11. Fix any merge conflicts and push the code (note: the current schema should now be the new style schema).
 12. Run `python3 clean_start -f` and quit when the database is fully loaded (ctrl+c). This will create a new database _rpg_database_ with the current (new style) schema.
@@ -19,7 +19,7 @@ To migrate the database (if you have old content/new user accounts on the server
 15. Run `python3 migrations/data_migration_v1.py` (or whatever migration version we are on). **NOTE**: you can use `python3 clean_start.py -f` while debugging your migration script as it will only reset the new style database while leaving the old one unchanged.
 
 > Considering dumping full database schema as well as data .. this might prevent conflicts with prebuilt_objects.py
-16. Dump the database. Run `mysqldump -u elthran -h localhost -p7ArQMuTUSoxXqEfzYfUR 'rpg_database' > static/mydb_new_database.sql`. (dumps data and schema)
+16. Dump the database. Run `mysqldump -u elthran -h localhost -p7ArQMuTUSoxXqEfzYfUR 'rpg_database' > mydb_new_database.sql`. (dumps data and schema)
 17. Upload this file to the [server](https://www.pythonanywhere.com/user/elthran/files/home/elthran).
 18. [Migrate the code on the server to the latest version](https://github.com/elthran/RPG-Game/wiki/Update-Python-Anywhere-Server-to-latest-commit-on-Distribution-branch)
 19. Next delete and recreate the database. Run `mysql -h elthran.mysql.pythonanywhere-services.com -u elthran -p7ArQMuTUSoxXqEfzYfUR`. 
