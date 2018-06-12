@@ -12,13 +12,13 @@
 > 1. Update private_config.py SERVER_DATABASE_URL if needed [private_config.py](https://www.pythonanywhere.com/user/elthran/files/home/elthran/rpg_game/private_config.py?edit)
 
 > 2. Update private_config.py and set the SECRET_KEY if needed (using python generate a random key, **DO NOT PUSH private_config.py TO GITHUB OR YOU WILL HAVE TO REDO ALL YOUR PRIVATE KEYS!**)
-10. Go back to [database migration instructions](https://github.com/elthran/RPG-Game/wiki/Database-migration-instructions)
-11. Go to [PythonAnyWhere -> Web tab](https://www.pythonanywhere.com/user/elthran/webapps/#tab_id_elthran_pythonanywhere_com) and click on the **Reload elthran.pythonanywhere.com** button.
-12. Inevitably ... debug the errors found in (order of usefulness, new data appears at bottom of files) 
+
+9. Go to [PythonAnyWhere -> Web tab](https://www.pythonanywhere.com/user/elthran/webapps/#tab_id_elthran_pythonanywhere_com) and click on the **Reload elthran.pythonanywhere.com** button.
+10. Inevitably ... debug the errors found in (order of usefulness, new data appears at bottom of files) 
 * https://www.pythonanywhere.com/user/elthran/files/var/log/elthran.pythonanywhere.com.error.log and 
 * https://www.pythonanywhere.com/user/elthran/files/var/log/elthran.pythonanywhere.com.access.log and 
 * https://www.pythonanywhere.com/user/elthran/files/var/log/elthran.pythonanywhere.com.server.log.
-13. Commit and push your fixes back to the distribution branch for reintegration into the master branch.
+11. Commit and push your fixes back to the distribution branch for reintegration into the master branch.
 
 ### Helpful tips:
 Upgrade a package using: `pip3.5 install --user -U jinja2` - the --user installs for the pythonanwhere user (me), -U or --upgrade upgrades the package.
