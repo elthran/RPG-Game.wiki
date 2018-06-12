@@ -1,11 +1,12 @@
-To update the game on our server you need to follow a few steps:
-1. Log into [PythonAnywhere.com](https://www.pythonanywhere.com/login/).
-2. Follow [Database Migration instructions](https://github.com/elthran/RPG-Game/wiki/Database-migration-instructions) if you want to keep the current user data (_recommended_). If you didn't just come from there ... :)
-3. Open a Bash Console on pythonanywhere.com
-4. $ `cd rpg_game` to the game folder (should show which branch of GitHub it's connected to)
-5. $ `git fetch && git pull` to load the latest version (head) of the distribution branch.
-6. $ `export FLASK_APP=elthranonline` - set flask app variable
-7. $ `/home/marlen :rpg_game$ pip3 install --user .` - install the new version
+### To update the game on our server you need to follow a few steps:
+1. Follow [Database Migration instructions](https://github.com/elthran/RPG-Game/wiki/Database-migration-instructions) if you want to keep the current user data (_recommended_). If you didn't just come from there ... :)
+2. **After** migrating the Database -> update the _distribution_ branch to the latest version of master via a [Pull Request on GitHub](https://github.com/elthran/RPG-Game/pulls)
+3. Log into [PythonAnywhere.com](https://www.pythonanywhere.com/login/).
+4. Open a Bash Console on pythonanywhere.com
+5. $ `cd rpg_game` to the game folder (should show which branch of GitHub it's connected to)
+6. $ `git fetch && git pull` to load the latest version (head) of the distribution branch.
+7. $ `export FLASK_APP=elthranonline` - set flask app variable
+8. $ `/home/marlen :rpg_game$ pip3 install --user .` - install the new version
 > **Option steps (the ones about setting the url and secret key).
 
 > 1. Update private_config.py SERVER_DATABASE_URL if needed [private_config.py](https://www.pythonanywhere.com/user/elthran/files/home/elthran/rpg_game/private_config.py?edit)
