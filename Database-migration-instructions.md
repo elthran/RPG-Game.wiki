@@ -30,7 +30,7 @@ To migrate the database (if you have old content/new user accounts on the server
 4. Finally import the migrated database into the server database via `mysql -h elthran.mysql.pythonanywhere-services.com -u elthran -p7ArQMuTUSoxXqEfzYfUR 'elthran$rpg_database' < mydb_new_database.sql`
 5. Reload the web app (if you have migrated the code base as well).
 > Take a long break.
-### Fianlly
+### Finally
 1. [Migrate the code on the server to the latest version](https://github.com/elthran/RPG-Game/wiki/Update-Python-Anywhere-Server-to-latest-commit-on-Distribution-branch)
 
 
